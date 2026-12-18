@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compare flexible plans and choose the right fit.">
+  <title>Simple, transparent pricing</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <section class="pricing-section" aria-labelledby="pricing-title">
+    <header class="pricing-header">
+      <h2 id="pricing-title">Simple, transparent pricing</h2>
+      <p>Pick the plan that fits your team. Switch to yearly and save 20%.</p>
+    </header>
+
+    <div class="billing-toggle" role="group" aria-label="Billing period">
+      <button class="toggle-button active" id="monthly" type="button" aria-pressed="true">Monthly</button>
+      <div class="yearly-option">
+        <button class="toggle-button" id="yearly" type="button" aria-pressed="false">Yearly</button>
+        <span class="savings-badge">Save 20%</span>
+      </div>
+    </div>
+
+    <div class="card-grid">
+      <article class="card">
+        <header class="card-header">
+          <h3>Starter</h3>
+          <p>For individuals getting started</p>
+        </header>
+        <div class="price-block">
+          <div class="price-line">
+            <span class="currency" aria-label="Indian rupees">₹</span><span class="price" data-monthly="299" data-yearly="2870">299</span>
+            <span class="unit" data-monthly="per month" data-yearly="per year">per month</span>
+          </div>
+          <p class="billing-note" data-monthly="" data-yearly="Billed yearly. Save 20%"></p>
+        </div>
+        <hr>
+        <ul class="features">
+          <li><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.25"></circle><path d="m6.5 10 2.2 2.2 4.8-4.8"></path></svg>1 project</li>
+          <li><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.25"></circle><path d="m6.5 10 2.2 2.2 4.8-4.8"></path></svg>5 GB storage</li>
+          <li><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.25"></circle><path d="m6.5 10 2.2 2.2 4.8-4.8"></path></svg>Basic analytics</li>
+          <li><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.25"></circle><path d="m6.5 10 2.2 2.2 4.8-4.8"></path></svg>Email support</li>
+          <li><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.25"></circle><path d="m6.5 10 2.2 2.2 4.8-4.8"></path></svg>Community access</li>
+        </ul>
+        <footer class="card-footer">
+          <button class="cta cta-outline" type="button">Get Started</button>
+        </footer>
+      </article>
+
+      <article class="card card-pro">
+        <span class="plan-ribbon ribbon-popular">Popular</span>
+        <header class="card-header">
+          <h3>Pro</h3>
+          <p>For growing teams</p>
+        </header>
+        <div class="price-block">
+          <div class="price-line">
+            <span class="currency" aria-label="Indian rupees">₹</span><span class="price" data-monthly="499" data-yearly="4790">499</span>
+            <span class="unit" data-monthly="per month" data-yearly="per year">per month</span>
+          </div>
+          <p class="billing-note" data-monthly="" data-yearly="Billed yearly. Save 20%"></p>
+        </div>
+        <hr>
+        <ul class="features">
+          <li><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.25"></circle><path d="m6.5 10 2.2 2.2 4.8-4.8"></path></svg>10 projects</li>
+          <li><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.25"></circle><path d="m6.5 10 2.2 2.2 4.8-4.8"></path></svg>50 GB storage</li>
+          <li><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.25"></circle><path d="m6.5 10 2.2 2.2 4.8-4.8"></path></svg>Advanced analytics</li>
+          <li><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.25"></circle><path d="m6.5 10 2.2 2.2 4.8-4.8"></path></svg>Priority email support</li>
+          <li><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.25"></circle><path d="m6.5 10 2.2 2.2 4.8-4.8"></path></svg>Custom domains</li>
+        </ul>
+        <footer class="card-footer">
+          <button class="cta cta-primary" type="button">Start Pro</button>
+        </footer>
+      </article>
+
+      <article class="card">
+        <span class="plan-ribbon ribbon-value">Best Value</span>
+        <header class="card-header">
+          <h3>Team</h3>
+          <p>For larger organizations</p>
+        </header>
+        <div class="price-block">
+          <div class="price-line">
+            <span class="currency" aria-label="Indian rupees">₹</span><span class="price" data-monthly="999" data-yearly="9590">999</span>
+            <span class="unit" data-monthly="per month" data-yearly="per year">per month</span>
+          </div>
+          <p class="billing-note" data-monthly="" data-yearly="Billed yearly. Save 20%"></p>
+        </div>
+        <hr>
+        <ul class="features">
+          <li><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.25"></circle><path d="m6.5 10 2.2 2.2 4.8-4.8"></path></svg>Unlimited projects</li>
+          <li><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.25"></circle><path d="m6.5 10 2.2 2.2 4.8-4.8"></path></svg>500 GB storage</li>
+          <li><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.25"></circle><path d="m6.5 10 2.2 2.2 4.8-4.8"></path></svg>Team collaboration tools</li>
+          <li><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.25"></circle><path d="m6.5 10 2.2 2.2 4.8-4.8"></path></svg>Role-based permissions</li>
+          <li><svg aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.25"></circle><path d="m6.5 10 2.2 2.2 4.8-4.8"></path></svg>Dedicated account manager</li>
+        </ul>
+        <footer class="card-footer">
+          <button class="cta cta-outline" type="button">Contact Sales</button>
+        </footer>
+      </article>
+    </div>
+  </section>
+  <script src="js/script.js"></script>
+</body>
+</html>
